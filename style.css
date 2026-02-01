@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(202, 0, 0);
+    color: white;
+    font: normal 20pt arial;
+}
+
+button {
+    color: white;
+    background-color: black;
+    font: bold 30pt arial;
+    border-radius: 20pt;
+    padding: 10pt;
+}
+
+#bomdia {
+    color: green;
+    font: italic 25pt arial;
+}
